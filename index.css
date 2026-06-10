@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden; /* to prvent page scrolling avoid to use this inside body  */
+}
+
+#abc{
+    width:200px;
+    height:200px;
+    background-color: aqua;
+    position: absolute;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) .2s;
+}
